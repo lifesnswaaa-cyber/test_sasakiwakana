@@ -1,0 +1,14 @@
+# --- データ解析用 ---
+pandas
+Pillow
+PyQt6
+diffusers
+transformers
+accelerate
+torch
+safetensors
+requests
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
